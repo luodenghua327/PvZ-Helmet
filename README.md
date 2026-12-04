@@ -2,7 +2,7 @@
 
 《植物大战僵尸》一代的同人改版源码仓库。
 
-当前主线基于 [PvZ-Portable](https://github.com/wszqkzqk/PvZ-Portable)（C++ / SDL3），采用「只改代码、不改 pak 美术」的方式实现玩法改版。仓库中的 `third_party/PvZ-Portable` 是带修改的源码快照，`game/` 是早期 Godot 重写工程，保留作参考。
+当前主线基于 [PvZ-Portable](https://github.com/wszqkzqk/PvZ-Portable)（C++ / SDL3），采用「只改代码、不改 pak 美术」的方式实现玩法改版。仓库中的 `third_party/PvZ-Portable` 是当前唯一的主线源码快照。
 
 ## 已实现内容
 
@@ -20,7 +20,6 @@
 
 ```
 third_party/PvZ-Portable/   当前主线 C++ 源码（含修改）
-game/                       早期 Godot 工程源码（不含美术/音频资源）
 docs/                       设计与构建文档（证据截图未入库）
 tools/                      构建、打包、素材处理脚本
 scripts/                    构建/运行辅助脚本
