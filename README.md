@@ -14,16 +14,12 @@
 - 游戏内调试面板（F1-F8）、设置面板、启动器 `PvZModLauncher.exe`。
 - 中文图鉴/提示文本、菜单与关卡节奏调整。
 
-具体行为、数值和自测记录见 `docs/22-portable-mod-build.md` 与 `docs/design/`。
-
 ## 仓库结构
 
 ```
 third_party/PvZ-Portable/   当前主线 C++ 源码（含修改）
-docs/                       设计与构建文档（证据截图未入库）
 tools/                      构建、打包、素材处理脚本
 scripts/                    构建/运行辅助脚本
-handover/                   开发交接记录
 ```
 
 ## 构建（Windows）
@@ -35,7 +31,7 @@ handover/                   开发交接记录
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\pvz-mod-build.ps1 -Dist
 ```
 
-脚本默认使用本机路径（Visual Studio、vcpkg）。如果你的环境不同，请按 `docs/10-build-windows.md` 修改脚本顶部变量。
+脚本默认使用本机路径（Visual Studio、vcpkg）。如果你的环境不同，请修改脚本顶部的路径变量。
 
 产物：`build/windows/dist/pvz-portable.exe`。
 
