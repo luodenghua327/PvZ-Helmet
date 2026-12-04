@@ -1,0 +1,40 @@
+# Build outputs
+build/
+out/
+run/
+build_repo/
+
+# Third-party dependencies downloaded locally
+tools/vcpkg/
+tools/ninja/
+tools/godot/
+
+# Godot generated / imported content
+game/.godot/
+game/export/
+game/assets/
+game/mods/assets/
+game/android/
+game/ohos/
+game2/
+third_party/PVZ-Godot-Dream/assets/
+third_party/PVZ-Godot-Dream/.godot/
+third_party/PVZ-Godot-Dream/export/
+
+# Original game assets (never commit)
+assets_private/
+officialArchive/
+*.pak
+*.apk
+*.ipa
+mods/override/
+mods/cards/
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+.hvigor/
