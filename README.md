@@ -18,20 +18,22 @@
 
 ```
 third_party/PvZ-Portable/   当前主线 C++ 源码（含修改）
-tools/                      构建、打包、素材处理脚本
-scripts/                    构建/运行辅助脚本
+tools/pvz-mod-build.ps1     一键配置 + 编译脚本
 ```
 
 ## 构建（Windows）
 
-需要：Visual Studio 2022 C++ 桌面工具链、CMake、Ninja、Git、vcpkg 依赖（SDL3 等）。
+需要：Visual Studio 2022 C++ 桌面工具链、CMake、Ninja、Git、vcpkg。
 
 ```powershell
-# 在本仓库根目录
+# 设置 vcpkg 根目录（只需一次）；脚本会自动查找 VS 自带的 CMake/Ninja
+$env:VCPKG_ROOT = 'D:\vcpkg'
+
+# 在本仓库根目录执行；首次运行会自动 configure 并安装 vcpkg 依赖
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\pvz-mod-build.ps1 -Dist
 ```
 
-脚本默认使用本机路径（Visual Studio、vcpkg）。如果你的环境不同，请修改脚本顶部的路径变量。
+如果 vcpkg 不在 `VCPKG_ROOT`，脚本还会尝试 `tools\vcpkg`、`D:\vcpkg`、`C:\vcpkg`。
 
 产物：`build/windows/dist/pvz-portable.exe`。
 
